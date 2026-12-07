@@ -85,10 +85,7 @@
 </div>
 
 ### Нейросети (а почему бы и нет?)
-<div align="center">
-  <img src="icons/perplexity.svg">
-  <img src="icons/chatgpt.svg">
-</div>
+*Перплексити и гопотой теперь не пользуюсь, а инконки дипсика и гугла лень искать и вставлять, потому только так - текстом.*
 
 ### MarkDown-редакторы (да, исключительно свой, так как в MarkText, Jopin, Obsidian, ReText, Ghostwriter и прочем мусоре работать невозможно)
 <div align="center">
